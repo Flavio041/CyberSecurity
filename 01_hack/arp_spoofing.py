@@ -40,6 +40,8 @@ def router_spoof(router_ip, router_mac, fake_mac, fake_ip):
     # Send the packet to the router (silent mode)
     send(arp_reply, verbose=False)
 
+
+
 # Check if the script is being executed directly (not imported as a module)
 if __name__ == "__main__":
     # Define IP and MAC addresses (can be parameterized for flexibility)
